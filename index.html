@@ -22,16 +22,49 @@
           <span>Back</span>
         </div>
         <h1>Enrollment Form</h1>
-        <p>Fill in the information below to enroll your child at the Stars of Tomorrow early childhood education school.</p>
+        <p>Fill in the information below to enroll your child at the Stars of Tomorrow early childhood education school.
+        </p>
+        <form method="post" enctype="multipart/form-data">
+          <fieldset class="child-info">
+            <legend>Child's Information</legend>
+            <div class="input-wrapper">
+              <label for="full-name">Full Name</label>
+              <input name="Full Name" id="full-name" type="text" placeholder="Child's full name">
+            </div>
+            <div class="input-wrapper">
+              <label for="birth-date">Date of Birth</label>
+              <input name="Date of Birth" id="birth-date" type="date">
+            </div>
+            <div class="select-wrapper">
+              <label for="gender">Gender</label>
+              <select name="Gender" id="gender">
+                <option value="female">Female</option>
+                <option value="male">Male</option>
+                <option value="none">I prefer not to answer</option>
+              </select>
+            </div>
+            <div class="textarea-wrapper">
+              <label for="medical-info">Medical Information</label>
+              <textarea name="Medical Information" id="medical-info" cols="30" rows="10" placeholder="Children's medical conditions, such as allergies, dietary restrictions..."></textarea>
+            </div>
+            <div class="droparea-wrapper">
+              <input name="Birth Certificate" type="file" id="birth-certificate">
+              <img src="assets/icons/cloud-upload.svg" alt="Cloud Upload Icon">
+              <p>click here to <br> select the files</p>
+            </div>
+          </fieldset>
+        </form>
       </div>
     </main>
     <aside>
       <div class="aside-container">
         <header>
           <img src="assets/logo.svg" alt="Stars of Tomorrow Logo">
-          <h2>Because every learning moment counts.</h2>
-          <p>Enroll your child in our school and watch them flourish in a welcoming, safe, and stimulating environment.</p>
+          <h2>Because every <strong>learning</strong> moment counts.</h2>
+          <p>Enroll your child in our school and watch them flourish in a welcoming, safe, and stimulating environment.
+          </p>
         </header>
+        <img src="assets/illustration.svg" alt="Classroom Illustration">
       </div>
     </aside>
   </div>
